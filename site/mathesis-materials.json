@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hardin233163-king-arrays",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/hardin233163-king-arrays",
-  "site_url": "https://papers.trureturing.org/hardin233163-king-arrays/",
   "doi": "10.5281/zenodo.24414706",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hardin233163-king-arrays",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hardin233163-king-arrays/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "hardin233163-king-arrays"
 }
